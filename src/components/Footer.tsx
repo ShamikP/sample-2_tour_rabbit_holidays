@@ -24,7 +24,7 @@ const Footer = () => {
                 alt="Travelogy India" 
                 className="h-14 w-auto bg-white rounded-lg p-1"
               />
-              <span className="text-xl font-bold">Travelogy India</span>
+              <span className="text-xl font-bold">Tour Rabbit Holidays</span>
             </div>
             <p className="text-primary-foreground/90 mb-4">
               Turning your travel dreams into reality with affordable and well-planned tours across domestic and international destinations.
@@ -53,22 +53,22 @@ const Footer = () => {
             <h3 className="text-lg font-semibold mb-4">Get in Touch</h3>
             <div className="space-y-3">
               <a
-                href="tel:+917678296843"
+                href="tel:+919618165352"
                 className="flex items-center gap-2 text-primary-foreground/90 hover:text-primary-foreground transition-colors"
               >
                 <Phone className="h-5 w-5" />
-                <span>+91 76782 96843</span>
+                <span>+91 96181 65352</span>
               </a>
               <a
-                href="mailto:info@travelogyindia.co.in"
+                href="mailto:tourrabbit456@gmail.com"
                 className="flex items-center gap-2 text-primary-foreground/90 hover:text-primary-foreground transition-colors"
               >
                 <Mail className="h-5 w-5" />
-                <span>info@travelogyindia.co.in</span>
+                <span>tourrabbit456@gmail.com</span>
               </a>
               <div className="flex gap-4 mt-4">
                 <a
-                  href="https://www.instagram.com/travelogyofficial"
+                  href="https://www.instagram.com/tour__rabbit"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-background/20 p-2 rounded-lg hover:bg-background/30 transition-colors"
@@ -77,7 +77,7 @@ const Footer = () => {
                   <Instagram className="h-5 w-5" />
                 </a>
                 <a
-                  href="https://www.youtube.com/@travelogy8261"
+                  href="https://www.youtube.com"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="bg-background/20 p-2 rounded-lg hover:bg-background/30 transition-colors"
@@ -91,7 +91,8 @@ const Footer = () => {
         </div>
 
         <div className="border-t border-primary-foreground/20 mt-8 pt-6 text-center text-primary-foreground/80">
-          <p>&copy; {new Date().getFullYear()} Travelogy India. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Tour Rabbit Holdiays. All rights reserved.</p>
+          <p>Developed by <a href="https://www.ctrlaltbuild.in/">CtrlAltBuild <i>Technologies</i></a></p>
         </div>
       </div>
     </footer>

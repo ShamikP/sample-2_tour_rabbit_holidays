@@ -26,7 +26,7 @@ const About = () => {
             <h2 className="text-4xl font-bold mb-8 text-center">Our Story</h2>
             <div className="space-y-6 text-lg text-muted-foreground">
               <p className="animate-fade-in">
-                Travelogy India was born from a simple belief: everyone deserves to explore the world without breaking the bank. We understand that travel is not just about visiting new places—it's about creating memories, discovering yourself, and experiencing the beauty of our diverse planet.
+                Tour Rabbit Holidays was born from a simple belief: everyone deserves to explore the world without breaking the bank. We understand that travel is not just about visiting new places—it's about creating memories, discovering yourself, and experiencing the beauty of our diverse planet.
               </p>
               <p className="animate-fade-in-up" style={{ animationDelay: "0.1s" }}>
                 Our journey began with a group of passionate travelers who wanted to share their love for exploration with others. We've carefully crafted each tour package to offer authentic experiences, from the serene valleys of the Himalayas to the vibrant streets of Malaysia.

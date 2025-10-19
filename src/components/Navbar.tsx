@@ -30,7 +30,7 @@ const Navbar = () => {
               alt="Travelogy India" 
               className="h-12 w-auto group-hover:scale-105 transition-transform"
             />
-            <span className="text-xl font-bold text-foreground hidden sm:inline">Travelogy India</span>
+            <span className="text-xl font-bold text-foreground hidden sm:inline">Tour Rabbit Holdiays</span>
           </Link>
 
           {/* Desktop Navigation */}

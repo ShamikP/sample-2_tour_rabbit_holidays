@@ -34,7 +34,7 @@ const Contact = () => {
     const whatsappMessage = `Name: ${formData.name}%0AEmail: ${formData.email}%0APhone: ${formData.phone}%0ATour Interest: ${formData.tour || "Not specified"}%0A%0AMessage: ${formData.message}`;
     
     // Open WhatsApp
-    window.open(`https://wa.me/917678296843?text=${whatsappMessage}`, "_blank");
+    window.open(`https://wa.me/919618165352?text=${whatsappMessage}`, "_blank");
     
     // Reset form
     setFormData({
@@ -175,7 +175,7 @@ const Contact = () => {
 
               <div className="space-y-6">
                 <a
-                  href="tel:+917678296843"
+                  href="tel:+919618165352"
                   className="flex items-start gap-4 p-6 bg-card rounded-lg shadow-card hover:shadow-hover transition-shadow"
                 >
                   <div className="bg-gradient-hero p-3 rounded-lg">
@@ -183,13 +183,13 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Phone</h3>
-                    <p className="text-muted-foreground">+91 76782 96843</p>
-                    <p className="text-sm text-muted-foreground mt-1">Mon-Sat, 9 AM - 8 PM</p>
+                    <p className="text-muted-foreground">+91 96181 65352</p>
+                    <p className="text-sm text-muted-foreground mt-1">Mon-Sat, 9 AM - 9 PM</p>
                   </div>
                 </a>
 
                 <a
-                  href="mailto:info@travelogyindia.co.in"
+                  href="mailto:tourrabbit456@gmail.com"
                   className="flex items-start gap-4 p-6 bg-card rounded-lg shadow-card hover:shadow-hover transition-shadow"
                 >
                   <div className="bg-gradient-hero p-3 rounded-lg">
@@ -197,7 +197,7 @@ const Contact = () => {
                   </div>
                   <div>
                     <h3 className="font-semibold mb-1">Email</h3>
-                    <p className="text-muted-foreground">info@travelogyindia.co.in</p>
+                    <p className="text-muted-foreground">tourrabbit456@gmail.com</p>
                     <p className="text-sm text-muted-foreground mt-1">We'll respond within 24 hours</p>
                   </div>
                 </a>
@@ -217,7 +217,7 @@ const Contact = () => {
                 <h3 className="text-xl font-semibold mb-4">Follow Us</h3>
                 <div className="flex gap-4">
                   <a
-                    href="https://www.instagram.com/travelogyofficial"
+                    href="https://www.instagram.com/tour__rabbit/"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-gradient-hero p-4 rounded-lg hover:opacity-90 transition-opacity"
@@ -226,7 +226,7 @@ const Contact = () => {
                     <Instagram className="h-6 w-6 text-primary-foreground" />
                   </a>
                   <a
-                    href="https://www.youtube.com/@travelogy8261"
+                    href="https://www.youtube.com"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="bg-gradient-hero p-4 rounded-lg hover:opacity-90 transition-opacity"
